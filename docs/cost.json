@@ -1,0 +1,168 @@
+{
+  "window": {
+    "from": "2026-01-01T00:00:00Z",
+    "to": "2026-03-31T23:59:59Z",
+    "label": "ENS Labs — Q1 2026 (Jan 1 – Mar 31, 2026)"
+  },
+  "basis": "annualized (Q1 × 4) ÷ trailing-12-month commits",
+  "financials": {
+    "income": 771258.86,
+    "employeeComp": 1719901.29,
+    "professionalServices": 310907.62,
+    "totalExpenses": 2433827.1600000006
+  },
+  "annualized": {
+    "opex": 9735308.640000002,
+    "payroll": 6879605.16
+  },
+  "q1Output": {
+    "commits": 335,
+    "prs": 131,
+    "reviews": 92,
+    "contributions": 558,
+    "teamSize": 16
+  },
+  "annualOutput": {
+    "commits": 1773,
+    "prs": 637,
+    "reviews": 471,
+    "contributions": 2881
+  },
+  "costPerCommit": {
+    "totalOpexAnnualized": 5490.867817258884,
+    "payrollAnnualized": 3880.2059560067682
+  },
+  "costPerContribution": {
+    "totalOpexAnnualized": 3379.1421867407157
+  },
+  "rows": [
+    {
+      "login": "gskril",
+      "name": "Greg",
+      "privilege": "Public member",
+      "commits": 87,
+      "prs": 23,
+      "reviews": 3
+    },
+    {
+      "login": "adraffy",
+      "name": "Andrew Raffensperger",
+      "privilege": "Public member",
+      "commits": 83,
+      "prs": 47,
+      "reviews": 19
+    },
+    {
+      "login": "TateB",
+      "name": "tate",
+      "privilege": "Public member",
+      "commits": 73,
+      "prs": 12,
+      "reviews": 9
+    },
+    {
+      "login": "makoto",
+      "name": "Makoto Inoue",
+      "privilege": "Public member",
+      "commits": 29,
+      "prs": 17,
+      "reviews": 5
+    },
+    {
+      "login": "Arachnid",
+      "name": "Nick Johnson",
+      "privilege": "Public member",
+      "commits": 16,
+      "prs": 4,
+      "reviews": 38
+    },
+    {
+      "login": "LeonmanRolls",
+      "name": "Leon Talbert",
+      "privilege": "Public member",
+      "commits": 15,
+      "prs": 5,
+      "reviews": 2
+    },
+    {
+      "login": "hiddentao",
+      "name": "Ram",
+      "privilege": "Collaborator (write)",
+      "commits": 11,
+      "prs": 8,
+      "reviews": 6
+    },
+    {
+      "login": "wentelteefje",
+      "name": "wentelteefje",
+      "privilege": "Public member",
+      "commits": 7,
+      "prs": 5,
+      "reviews": 1
+    },
+    {
+      "login": "mdtanrikulu",
+      "name": "Muhammed Tanrıkulu",
+      "privilege": "Collaborator (write)",
+      "commits": 6,
+      "prs": 2,
+      "reviews": 0
+    },
+    {
+      "login": "v1rtl",
+      "name": "v1rtl",
+      "privilege": "Collaborator (write)",
+      "commits": 5,
+      "prs": 6,
+      "reviews": 5
+    },
+    {
+      "login": "svemat01",
+      "name": "Jakob Helgesson",
+      "privilege": "Public member",
+      "commits": 3,
+      "prs": 2,
+      "reviews": 3
+    },
+    {
+      "login": "tayy-i",
+      "name": "tayy-i",
+      "privilege": "Collaborator (write)",
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0
+    },
+    {
+      "login": "schmidsi",
+      "name": "Simon Emanuel Schmid | ses.eth",
+      "privilege": "Public member",
+      "commits": 0,
+      "prs": 0,
+      "reviews": 1
+    },
+    {
+      "login": "bigint",
+      "name": "Yoginth",
+      "privilege": "Public member",
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0
+    },
+    {
+      "login": "jefflau",
+      "name": "Jeff Lau",
+      "privilege": "Public member",
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0
+    },
+    {
+      "login": "jlm0",
+      "name": "Jordy McNab",
+      "privilege": "Collaborator (write)",
+      "commits": 0,
+      "prs": 0,
+      "reviews": 0
+    }
+  ]
+}

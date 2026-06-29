@@ -1,0 +1,14 @@
+{
+  "name": "enslabsactivity",
+  "version": "1.0.0",
+  "description": "Map the real contributors behind github.com/ensdomains by commit privilege, measure their last-12-month activity, estimate ENS-ecosystem share, and render a dashboard.",
+  "type": "module",
+  "scripts": {
+    "scan": "node ens-activity.mjs",
+    "cost": "node cost-illustration.mjs",
+    "build": "node ens-activity.mjs && node cost-illustration.mjs && mkdir -p docs && cp out/index.html out/data.json out/cost.json docs/ && touch docs/.nojekyll"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
